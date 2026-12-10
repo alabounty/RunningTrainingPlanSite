@@ -1187,7 +1187,6 @@
       "title": "Strength A — Level 1",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 2 × 8–10.",
         "Dumbbell Romanian deadlift: 2 × 8–10.",
         "Clamshell: 2 × 12 per side.",
@@ -1199,7 +1198,6 @@
       "title": "Strength B — Level 1",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported bodyweight split squat: 2 × 8 per side; rear foot on floor.",
         "Glute bridge: 2 × 10–12.",
         "Side-lying leg raise: 2 × 10 per side.",
@@ -1273,7 +1271,6 @@
       "title": "Strength A — Level 1 — lighter week",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 1 × 8–10.",
         "Dumbbell Romanian deadlift: 1 × 8–10.",
         "Clamshell: 1 × 12 per side.",
@@ -1285,7 +1282,6 @@
       "title": "Strength B — Level 1 — lighter week",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported bodyweight split squat: 1 × 8 per side; rear foot on floor.",
         "Glute bridge: 1 × 10–12.",
         "Side-lying leg raise: 1 × 10 per side.",
@@ -1297,7 +1293,6 @@
       "title": "Strength A — Level 2",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 2 × 10–12.",
         "Dumbbell Romanian deadlift: 2 × 10–12.",
         "Clamshell: 2 × 15 per side.",
@@ -1309,7 +1304,6 @@
       "title": "Strength A — Level 2 — lighter week",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 1 × 10–12.",
         "Dumbbell Romanian deadlift: 1 × 10–12.",
         "Clamshell: 1 × 15 per side.",
@@ -1321,7 +1315,6 @@
       "title": "Strength B — Level 2",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported bodyweight split squat: 2 × 10–12 per side; rear foot on floor.",
         "Glute bridge: 2 × 15.",
         "Side-lying leg raise: 2 × 12–15 per side.",
@@ -1333,7 +1326,6 @@
       "title": "Strength B — Level 2 — lighter week",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported bodyweight split squat: 1 × 10–12 per side; rear foot on floor.",
         "Glute bridge: 1 × 15.",
         "Side-lying leg raise: 1 × 12–15 per side.",
@@ -1345,7 +1337,6 @@
       "title": "Strength A — Level 3",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 3 × 8–10.",
         "Dumbbell Romanian deadlift: 3 × 8–10.",
         "Light-band clamshell: 2 × 10–12 per side.",
@@ -1357,7 +1348,6 @@
       "title": "Strength A — Level 3 — lighter week",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 2 × 8–10.",
         "Dumbbell Romanian deadlift: 2 × 8–10.",
         "Light-band clamshell: 1 × 10–12 per side.",
@@ -1369,7 +1359,6 @@
       "title": "Strength B — Level 3",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported dumbbell split squat: 3 × 8 per side; rear foot on floor.",
         "Dumbbell glute bridge: 3 × 10–12.",
         "Light-band side-lying leg raise: 2 × 10 per side.",
@@ -1381,7 +1370,6 @@
       "title": "Strength B — Level 3 — lighter week",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported dumbbell split squat: 2 × 8 per side; rear foot on floor.",
         "Dumbbell glute bridge: 2 × 10–12.",
         "Light-band side-lying leg raise: 1 × 10 per side.",
@@ -1393,7 +1381,6 @@
       "title": "Strength A — Level 4",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 3 × 10–12.",
         "Dumbbell Romanian deadlift: 3 × 10–12.",
         "Banded clamshell: 2 × 12–15 per side.",
@@ -1405,7 +1392,6 @@
       "title": "Strength A — Level 4 — lighter week",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Goblet squat: 2 × 10–12.",
         "Dumbbell Romanian deadlift: 2 × 10–12.",
         "Banded clamshell: 1 × 12–15 per side.",
@@ -1417,7 +1403,6 @@
       "title": "Strength B — Level 4",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported dumbbell split squat: 3 × 10 per side; rear foot on floor.",
         "Dumbbell glute bridge: 3 × 12–15.",
         "Light-band side-lying leg raise: 2 × 12–15 per side.",
@@ -1429,7 +1414,6 @@
       "title": "Strength B — Level 4 — lighter week",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Supported dumbbell split squat: 2 × 10 per side; rear foot on floor.",
         "Dumbbell glute bridge: 2 × 12–15.",
         "Light-band side-lying leg raise: 1 × 12–15 per side.",
@@ -1441,7 +1425,6 @@
       "title": "Strength A — Level 5",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Heavier goblet squat: 3 × 6–8.",
         "Heavier dumbbell Romanian deadlift: 3 × 6–8.",
         "Banded clamshell: 2 × 12–15 per side; slightly firmer band if ready.",
@@ -1453,7 +1436,6 @@
       "title": "Strength A — Level 5 — lighter week",
       "label": "Strength A",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Heavier goblet squat: 2 × 6–8.",
         "Heavier dumbbell Romanian deadlift: 2 × 6–8.",
         "Banded clamshell: 1 × 12–15 per side; slightly firmer band if ready.",
@@ -1465,7 +1447,6 @@
       "title": "Strength B — Level 5",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Heavier supported dumbbell split squat: 3 × 6–8 per side; rear foot on floor.",
         "Heavier dumbbell glute bridge: 3 × 8–10.",
         "Banded side-lying leg raise: 2 × 12–15 per side; slightly firmer band if ready.",
@@ -1477,7 +1458,6 @@
       "title": "Strength B — Level 5 — lighter week",
       "label": "Strength B",
       "items": [
-        "Warm up: 5 minutes comfortable walking or cycling.",
         "Heavier supported dumbbell split squat: 2 × 6–8 per side; rear foot on floor.",
         "Heavier dumbbell glute bridge: 2 × 8–10.",
         "Banded side-lying leg raise: 1 × 12–15 per side; slightly firmer band if ready.",
