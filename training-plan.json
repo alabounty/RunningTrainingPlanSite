@@ -20,6 +20,7 @@
           "day": "2",
           "title": "3 miles easy",
           "workouts": [
+            "warmup",
             "a"
           ]
         },
@@ -39,6 +40,7 @@
           "day": "5",
           "title": "2 miles easy",
           "workouts": [
+            "warmup",
             "b"
           ]
         },
@@ -52,7 +54,9 @@
         {
           "day": "7",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -72,6 +76,7 @@
           "day": "9",
           "title": "3 miles easy",
           "workouts": [
+            "warmup",
             "a"
           ]
         },
@@ -91,6 +96,7 @@
           "day": "12",
           "title": "2 miles easy",
           "workouts": [
+            "warmup",
             "b"
           ]
         },
@@ -104,7 +110,9 @@
         {
           "day": "14",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -124,6 +132,7 @@
           "day": "16",
           "title": "3 miles easy",
           "workouts": [
+            "warmup",
             "a"
           ]
         },
@@ -143,6 +152,7 @@
           "day": "19",
           "title": "2.5 miles easy",
           "workouts": [
+            "warmup",
             "b"
           ]
         },
@@ -156,7 +166,9 @@
         {
           "day": "21",
           "title": "3.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -176,7 +188,8 @@
           "day": "23",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-light"
           ]
         },
         {
@@ -195,7 +208,8 @@
           "day": "26",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-light"
           ]
         },
         {
@@ -208,7 +222,9 @@
         {
           "day": "28",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -228,7 +244,8 @@
           "day": "30",
           "title": "2.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-2"
           ]
         },
         {
@@ -241,13 +258,16 @@
         {
           "day": "32",
           "title": "1 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "33",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-2"
           ]
         },
         {
@@ -260,7 +280,9 @@
         {
           "day": "35",
           "title": "2.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -280,7 +302,8 @@
           "day": "37",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-2"
           ]
         },
         {
@@ -293,13 +316,16 @@
         {
           "day": "39",
           "title": "1 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "40",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-2"
           ]
         },
         {
@@ -312,7 +338,9 @@
         {
           "day": "42",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -332,7 +360,8 @@
           "day": "44",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-2"
           ]
         },
         {
@@ -345,13 +374,16 @@
         {
           "day": "46",
           "title": "1.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "47",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-2"
           ]
         },
         {
@@ -364,7 +396,9 @@
         {
           "day": "49",
           "title": "3.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -384,7 +418,8 @@
           "day": "51",
           "title": "2.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-2-light"
           ]
         },
         {
@@ -397,13 +432,16 @@
         {
           "day": "53",
           "title": "1 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "54",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-2-light"
           ]
         },
         {
@@ -416,7 +454,9 @@
         {
           "day": "56",
           "title": "2.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -436,7 +476,8 @@
           "day": "58",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-3"
           ]
         },
         {
@@ -450,6 +491,7 @@
           "day": "60",
           "title": "1.5 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -457,7 +499,8 @@
           "day": "61",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-3"
           ]
         },
         {
@@ -470,7 +513,9 @@
         {
           "day": "63",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -490,7 +535,8 @@
           "day": "65",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-3"
           ]
         },
         {
@@ -504,6 +550,7 @@
           "day": "67",
           "title": "2 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -511,7 +558,8 @@
           "day": "68",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-3"
           ]
         },
         {
@@ -524,7 +572,9 @@
         {
           "day": "70",
           "title": "3.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -544,7 +594,8 @@
           "day": "72",
           "title": "3.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-3"
           ]
         },
         {
@@ -558,6 +609,7 @@
           "day": "74",
           "title": "2.5 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -565,7 +617,8 @@
           "day": "75",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-3"
           ]
         },
         {
@@ -578,7 +631,9 @@
         {
           "day": "77",
           "title": "4 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -598,7 +653,8 @@
           "day": "79",
           "title": "3 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-3-light"
           ]
         },
         {
@@ -611,13 +667,16 @@
         {
           "day": "81",
           "title": "2 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "82",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-3-light"
           ]
         },
         {
@@ -630,7 +689,9 @@
         {
           "day": "84",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -650,7 +711,8 @@
           "day": "86",
           "title": "3.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-4"
           ]
         },
         {
@@ -664,6 +726,7 @@
           "day": "88",
           "title": "2.5 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -671,7 +734,8 @@
           "day": "89",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-4"
           ]
         },
         {
@@ -684,7 +748,9 @@
         {
           "day": "91",
           "title": "4 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -704,7 +770,8 @@
           "day": "93",
           "title": "4 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-4"
           ]
         },
         {
@@ -718,6 +785,7 @@
           "day": "95",
           "title": "3 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -725,7 +793,8 @@
           "day": "96",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-4"
           ]
         },
         {
@@ -738,7 +807,9 @@
         {
           "day": "98",
           "title": "4.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -758,7 +829,8 @@
           "day": "100",
           "title": "4 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-4"
           ]
         },
         {
@@ -772,6 +844,7 @@
           "day": "102",
           "title": "3.5 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -779,7 +852,8 @@
           "day": "103",
           "title": "2.5 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-4"
           ]
         },
         {
@@ -792,7 +866,9 @@
         {
           "day": "105",
           "title": "5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -812,7 +888,8 @@
           "day": "107",
           "title": "3.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-4-light"
           ]
         },
         {
@@ -825,13 +902,16 @@
         {
           "day": "109",
           "title": "3 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "110",
           "title": "2 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-4-light"
           ]
         },
         {
@@ -844,7 +924,9 @@
         {
           "day": "112",
           "title": "4.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -864,7 +946,8 @@
           "day": "114",
           "title": "4.5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-5"
           ]
         },
         {
@@ -879,6 +962,7 @@
           "day": "116",
           "title": "4 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -886,7 +970,8 @@
           "day": "117",
           "title": "3 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-5"
           ]
         },
         {
@@ -899,7 +984,9 @@
         {
           "day": "119",
           "title": "5.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -919,7 +1006,8 @@
           "day": "121",
           "title": "5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-5"
           ]
         },
         {
@@ -934,6 +1022,7 @@
           "day": "123",
           "title": "4.5 miles easy; optional 4 × 10 sec strides if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -941,7 +1030,8 @@
           "day": "124",
           "title": "3 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-5"
           ]
         },
         {
@@ -954,7 +1044,9 @@
         {
           "day": "126",
           "title": "6 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -974,7 +1066,8 @@
           "day": "128",
           "title": "5 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-5"
           ]
         },
         {
@@ -989,6 +1082,7 @@
           "day": "130",
           "title": "4.5 miles easy; optional 6 × 1 min controlled fartlek if ready",
           "workouts": [
+            "warmup",
             "speed"
           ]
         },
@@ -996,7 +1090,8 @@
           "day": "131",
           "title": "3 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-5"
           ]
         },
         {
@@ -1009,7 +1104,9 @@
         {
           "day": "133",
           "title": "6 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     },
@@ -1029,7 +1126,8 @@
           "day": "135",
           "title": "4 miles easy",
           "workouts": [
-            "a"
+            "warmup",
+            "a-5-light"
           ]
         },
         {
@@ -1043,13 +1141,16 @@
         {
           "day": "137",
           "title": "3.5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         },
         {
           "day": "138",
           "title": "2.5 miles easy",
           "workouts": [
-            "b"
+            "warmup",
+            "b-5-light"
           ]
         },
         {
@@ -1062,7 +1163,9 @@
         {
           "day": "140",
           "title": "5 miles easy",
-          "workouts": []
+          "workouts": [
+            "warmup"
+          ]
         }
       ]
     }
@@ -1073,7 +1176,7 @@
       "label": "Mobility",
       "items": [
         "Use gentle, comfortable movement for about 5–8 minutes on 3–5 days per week. Do not force range or use stretching to push through soreness.",
-        "Before each run: walk comfortably for 5 minutes, then gentle marching for 30–60 seconds and 8–10 knee-to-wall ankle rocks per side. Keep the heel down; omit rocks if they reproduce outer-foot/ankle pain.",
+        "Before running, use the separate Run warm-up routine. Keep this mobility session for afterward or another time; it does not need to be repeated before every run.",
         "Separate mobility session: supine hip rotations with knees bent, 6–8 slow repetitions per side within a comfortable range; do not pull the knee across the body or into the sore outer hip.",
         "Gentle calf stretch: 20 seconds per side with the knee straight, then 20 seconds with it slightly bent. No bouncing; omit if it reproduces outer-foot/ankle pain. Do sustained stretches after running or separately, rather than before.",
         "Temporarily omit deep pigeon, figure-four, and side stretches that pull across the sore outer hip. Do not foam roll or deeply massage directly over the bony outer hip.",
@@ -1081,35 +1184,27 @@
       ]
     },
     "a": {
-      "title": "Strength A - about 25 minutes",
+      "title": "Strength A — Level 1",
       "label": "Strength A",
       "items": [
-        "Do strength after the easy run or several hours later. First two weeks: one set per exercise with light loads; thereafter two sets if recovered. Skip or modify anything that reproduces hip/foot pain.",
-        "Warm up: 5 minutes of comfortable walking or cycling.",
-        "Goblet squat: 2 × 8–10; comfortable depth, knees follow toes. Knees may move past toes.",
-        "Dumbbell Romanian deadlift: 2 × 8–10; soft knees, hips back, weights close.",
-        "Clamshell: 2 × 12–15 per side; keep hips stacked without rolling backward.",
-        "Straight-knee calf raise: 2 × 10–12, both feet on flat ground; lower over 3 seconds. Omit if it reproduces outer-foot/ankle soreness; do not assume seated raises will be comfortable.",
-        "Supported single-leg balance: 2 × 20–30 seconds per side; stand near support and keep pressure across the foot.",
-        "Rest 60–90 seconds between strength sets; finish with 2–3 repetitions in reserve.",
-        "Build consistency before adding weight. Add the smallest available load only when all sets feel controlled with 2–3 repetitions in reserve and no symptom increase the next morning; hold running mileage that week. No jumps or loaded hopping initially.",
-        "Avoid lying directly on the sore right outer hip. Modify or omit side-lying exercises and side planks if pressure or the movement increases soreness; do not force completion of every exercise."
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 2 × 8–10.",
+        "Dumbbell Romanian deadlift: 2 × 8–10.",
+        "Clamshell: 2 × 12 per side.",
+        "Two-leg straight-knee calf raise: 2 × 10–12 on flat ground; lower slowly.",
+        "Supported single-leg balance: 2 × 20 seconds per side."
       ]
     },
     "b": {
-      "title": "Strength B - about 20–25 minutes",
+      "title": "Strength B — Level 1",
       "label": "Strength B",
       "items": [
-        "Do strength after the easy run or several hours later. First two weeks: one set per exercise with light loads; thereafter two sets if recovered. Skip or modify anything that reproduces hip/foot pain.",
-        "Warm up: 5 minutes of comfortable walking or cycling.",
-        "Supported split squat: 2 × 8 per side; rear foot stays on floor, hold a rack for balance.",
-        "Glute bridge: 2 × 10–15; lift through hips without arching the lower back.",
-        "Side-lying leg raise: 2 × 10–12 per side; top leg slightly behind you, toes facing forward.",
-        "Seated bent-knee calf raise: 2 × 12–15; knees about 90°, feet on flat ground. Raise and lower slowly; add a dumbbell on the thigh only when easy.",
-        "Side plank: 2 × 20–30 seconds per side; start from knees if needed.",
-        "Rest 60–90 seconds between strength sets; finish with 2–3 repetitions in reserve.",
-        "Build consistency before adding weight. Add the smallest available load only when all sets feel controlled with 2–3 repetitions in reserve and no symptom increase the next morning; hold running mileage that week. No jumps or loaded hopping initially.",
-        "Avoid lying directly on the sore right outer hip. Modify or omit side-lying exercises and side planks if pressure or the movement increases soreness; do not force completion of every exercise."
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported bodyweight split squat: 2 × 8 per side; rear foot on floor.",
+        "Glute bridge: 2 × 10–12.",
+        "Side-lying leg raise: 2 × 10 per side.",
+        "Seated bent-knee calf raise: 2 × 12–15; light load or bodyweight.",
+        "Side plank from knees: 2 × 20 seconds per side."
       ]
     },
     "rules": {
@@ -1123,12 +1218,16 @@
         "Advance only after a comfortable week with no foot pain and no increase above baseline hip soreness during runs, afterward, or the next morning. Repeat or step back if symptoms increase, fatigue accumulates, or strength soreness affects running. Arrange a sports PT assessment if low-level hip soreness persists despite reduced training, or if foot pain returns; obtain guidance before progressing.",
         "Pinpoint bony foot tenderness, swelling, rest/night pain, or painful walking needs medical assessment before running. Inability to bear weight warrants urgent assessment.",
         "Easy means full-sentence conversation, roughly effort 2–3 out of 10; use effort rather than a pace target. Use flat, predictable surfaces; choose a treadmill or cross-training when footing is icy.",
-        "Begin each run with 5 minutes of comfortable walking and finish with a short walk. Walk breaks are fine when pain-free. Running mileage includes any strides or faster segments.",
+        "Before each run use the 8–10 minute Run warm-up routine, including 4–5 minutes walking; finish with a short walk. Warm-up walking and drills are separate from the listed running mileage. Walk breaks are fine when comfortable. Running mileage includes any strides or faster segments.",
         "Pickleball counts as additional impact and lateral loading, not recovery. Initially replace a run with it rather than add it, and avoid combining both on the same day. Stop if symptomatic.",
         "Optional cross-training: 20–40 minutes of easy cycling or swimming only if comfortable during and the following morning. Keep at least one full rest day.",
         "The schedule is a suggested progression, not a guaranteed safe rate. Do not increase mileage, running frequency, strength load, and speed simultaneously.",
         "After this block, hold a comfortable volume for several weeks. Plan the final 8–12 weeks around the actual May race distance and date; this block has no race taper.",
-        "Four days from week 5 is the default. See the fifth-day option from week 17; it redistributes mileage and requires holding weekly volume and faster running during the transition."
+        "Four days from week 5 is the default. See the fifth-day option from week 17; it redistributes mileage and requires holding weekly volume and faster running during the transition.",
+        "Strength progression: levels 1–5 are suggested for weeks 1–4, 5–8, 9–12, 13–16 and 17–20. Advance only after two comfortable sessions at the current prescription without increased hip or foot symptoms later or the next morning; repeat the earlier level when needed. The lighter workouts every fourth week reduce sets.",
+        "Within each strength level, start at the bottom of each rep range and add repetitions first. Once the top of the range is controlled for two sessions with 2–3 repetitions still possible, add the smallest available weight (about 2–5% where practical) and return to the lower rep target. Do not increase weight when also adding sets or changing exercise variation.",
+        "When first increasing strength sets, load, or exercise difficulty, hold running mileage at the previous comfortable level and skip new speed or frequency increases. Level changes are optional ceilings, not automatic calendar requirements.",
+        "For side-lying strength movements, omit or substitute a comfortable standing hip abduction if lying on the hip provokes soreness. Omit side planks if pressure aggravates the hip. Keep balance and calf work on flat ground; foot pain or increased hip soreness means stop that movement and use the previously comfortable level."
       ]
     },
     "speed": {
@@ -1152,7 +1251,238 @@
         "For the first two five-day weeks, move 1.5 miles from Thursday to Wednesday: Wednesday becomes 1.5 miles easy, and Thursday is shortened by 1.5 miles. Weekly mileage stays unchanged. Hold the previous comfortable weekly total during this frequency change; do not also take the scheduled mileage increase.",
         "Keep Tuesday, Wednesday and Thursday easy during this transition; skip strides and fartlek. If three consecutive running days cause symptoms or fatigue, return to four days.",
         "After two comfortable five-day weeks, keep the same redistribution or return to four days. Add distance or speed only after frequency feels settled. Never add a fifth run on top of the listed mileage.",
-        "Keep Monday as full rest, strength after Tuesday and Friday runs, and Saturday available for rest or comfortable cross-training."
+        "Keep Monday as full rest, strength after Tuesday and Friday runs, and Saturday available for rest or comfortable cross-training.",
+        "On an optional fifth running day, use the same Run warm-up routine before starting."
+      ]
+    },
+    "warmup": {
+      "title": "Before-run dynamic warm-up — about 8–10 minutes",
+      "label": "Run warm-up",
+      "items": [
+        "Walk for 4–5 minutes, gradually increasing to a comfortable brisk pace. Then do one easy round of the movements below; this should prepare you, not tire you out.",
+        "Supported marching: 8 repetitions per side. Hold a wall or railing lightly, lift one knee to a comfortable height, then place the foot down gently. Stay upright; do not pull the knee toward your chest.",
+        "Supported hip openers (open the gate): 5 slow repetitions per side. Holding support, lift one bent knee slightly in front, gently rotate it outward a short distance, then lower the foot. Reset between repetitions; keep the pelvis facing forward. No large circles or knee crossing the body. Skip if the outer hip or supporting foot hurts.",
+        "Front-to-back leg swings: 8 small, controlled repetitions per side while holding support. Keep the pelvis steady and let the leg move through an easy range; no forceful kicks, sideways swings across the body, or bouncing into a stretch.",
+        "Shallow bodyweight squats: 6–8 comfortable repetitions, feet about hip-width apart. Use support if helpful. Keep these easy; omit if they provoke hip or foot symptoms.",
+        "Knee-to-wall ankle rocks: 8 repetitions per side, heel down and knee following the toes. Use a small range; omit if there is pinching or outer-foot/ankle pain.",
+        "Begin the run especially gently for the first 5 minutes; these minutes count toward the planned distance. No strides or faster running as part of the initial return-phase warm-up.",
+        "All movements are optional and should feel comfortable. Shorten the range or omit anything that increases baseline hip soreness or causes foot pain; stop rather than trying to warm through worsening pain. Check the response later that day and the following morning. Use only the walking portion if that is the most comfortable option."
+      ]
+    },
+    "a-light": {
+      "title": "Strength A — Level 1 — lighter week",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 1 × 8–10.",
+        "Dumbbell Romanian deadlift: 1 × 8–10.",
+        "Clamshell: 1 × 12 per side.",
+        "Two-leg straight-knee calf raise: 1 × 10–12 on flat ground; lower slowly.",
+        "Supported single-leg balance: 1 × 20 seconds per side."
+      ]
+    },
+    "b-light": {
+      "title": "Strength B — Level 1 — lighter week",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported bodyweight split squat: 1 × 8 per side; rear foot on floor.",
+        "Glute bridge: 1 × 10–12.",
+        "Side-lying leg raise: 1 × 10 per side.",
+        "Seated bent-knee calf raise: 1 × 12–15; light load or bodyweight.",
+        "Side plank from knees: 1 × 20 seconds per side."
+      ]
+    },
+    "a-2": {
+      "title": "Strength A — Level 2",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 2 × 10–12.",
+        "Dumbbell Romanian deadlift: 2 × 10–12.",
+        "Clamshell: 2 × 15 per side.",
+        "Two-leg straight-knee calf raise: 2 × 12–15 on flat ground; lower slowly.",
+        "Supported single-leg balance: 2 × 30 seconds per side; use lighter fingertip support."
+      ]
+    },
+    "a-2-light": {
+      "title": "Strength A — Level 2 — lighter week",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 1 × 10–12.",
+        "Dumbbell Romanian deadlift: 1 × 10–12.",
+        "Clamshell: 1 × 15 per side.",
+        "Two-leg straight-knee calf raise: 1 × 12–15 on flat ground; lower slowly.",
+        "Supported single-leg balance: 1 × 30 seconds per side; use lighter fingertip support."
+      ]
+    },
+    "b-2": {
+      "title": "Strength B — Level 2",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported bodyweight split squat: 2 × 10–12 per side; rear foot on floor.",
+        "Glute bridge: 2 × 15.",
+        "Side-lying leg raise: 2 × 12–15 per side.",
+        "Seated bent-knee calf raise: 2 × 15; light load if comfortable.",
+        "Side plank from knees: 2 × 30 seconds per side."
+      ]
+    },
+    "b-2-light": {
+      "title": "Strength B — Level 2 — lighter week",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported bodyweight split squat: 1 × 10–12 per side; rear foot on floor.",
+        "Glute bridge: 1 × 15.",
+        "Side-lying leg raise: 1 × 12–15 per side.",
+        "Seated bent-knee calf raise: 1 × 15; light load if comfortable.",
+        "Side plank from knees: 1 × 30 seconds per side."
+      ]
+    },
+    "a-3": {
+      "title": "Strength A — Level 3",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 3 × 8–10.",
+        "Dumbbell Romanian deadlift: 3 × 8–10.",
+        "Light-band clamshell: 2 × 10–12 per side.",
+        "Dumbbell two-leg straight-knee calf raise: 2 × 10–12 on flat ground.",
+        "Single-leg balance: 2 × 30 seconds per side; support within reach."
+      ]
+    },
+    "a-3-light": {
+      "title": "Strength A — Level 3 — lighter week",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 2 × 8–10.",
+        "Dumbbell Romanian deadlift: 2 × 8–10.",
+        "Light-band clamshell: 1 × 10–12 per side.",
+        "Dumbbell two-leg straight-knee calf raise: 1 × 10–12 on flat ground.",
+        "Single-leg balance: 1 × 30 seconds per side; support within reach."
+      ]
+    },
+    "b-3": {
+      "title": "Strength B — Level 3",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported dumbbell split squat: 3 × 8 per side; rear foot on floor.",
+        "Dumbbell glute bridge: 3 × 10–12.",
+        "Light-band side-lying leg raise: 2 × 10 per side.",
+        "Dumbbell seated bent-knee calf raise: 2 × 12–15.",
+        "Side plank from feet: 2 × 15–20 seconds per side; knees version if needed."
+      ]
+    },
+    "b-3-light": {
+      "title": "Strength B — Level 3 — lighter week",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported dumbbell split squat: 2 × 8 per side; rear foot on floor.",
+        "Dumbbell glute bridge: 2 × 10–12.",
+        "Light-band side-lying leg raise: 1 × 10 per side.",
+        "Dumbbell seated bent-knee calf raise: 1 × 12–15.",
+        "Side plank from feet: 1 × 15–20 seconds per side; knees version if needed."
+      ]
+    },
+    "a-4": {
+      "title": "Strength A — Level 4",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 3 × 10–12.",
+        "Dumbbell Romanian deadlift: 3 × 10–12.",
+        "Banded clamshell: 2 × 12–15 per side.",
+        "Dumbbell two-leg straight-knee calf raise: 3 × 10–12 on flat ground.",
+        "Single-leg balance with small forward toe taps: 2 × 5 per side; support within reach."
+      ]
+    },
+    "a-4-light": {
+      "title": "Strength A — Level 4 — lighter week",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Goblet squat: 2 × 10–12.",
+        "Dumbbell Romanian deadlift: 2 × 10–12.",
+        "Banded clamshell: 1 × 12–15 per side.",
+        "Dumbbell two-leg straight-knee calf raise: 2 × 10–12 on flat ground.",
+        "Single-leg balance with small forward toe taps: 1 × 5 per side; support within reach."
+      ]
+    },
+    "b-4": {
+      "title": "Strength B — Level 4",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported dumbbell split squat: 3 × 10 per side; rear foot on floor.",
+        "Dumbbell glute bridge: 3 × 12–15.",
+        "Light-band side-lying leg raise: 2 × 12–15 per side.",
+        "Dumbbell seated bent-knee calf raise: 3 × 12–15.",
+        "Side plank from feet: 2 × 25–30 seconds per side; knees version if needed."
+      ]
+    },
+    "b-4-light": {
+      "title": "Strength B — Level 4 — lighter week",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Supported dumbbell split squat: 2 × 10 per side; rear foot on floor.",
+        "Dumbbell glute bridge: 2 × 12–15.",
+        "Light-band side-lying leg raise: 1 × 12–15 per side.",
+        "Dumbbell seated bent-knee calf raise: 2 × 12–15.",
+        "Side plank from feet: 1 × 25–30 seconds per side; knees version if needed."
+      ]
+    },
+    "a-5": {
+      "title": "Strength A — Level 5",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Heavier goblet squat: 3 × 6–8.",
+        "Heavier dumbbell Romanian deadlift: 3 × 6–8.",
+        "Banded clamshell: 2 × 12–15 per side; slightly firmer band if ready.",
+        "Dumbbell two-leg straight-knee calf raise: 3 × 8–12 on flat ground; slightly heavier if ready.",
+        "Single-leg balance with small forward and diagonal toe taps: 2 × 5 each direction per side; support within reach."
+      ]
+    },
+    "a-5-light": {
+      "title": "Strength A — Level 5 — lighter week",
+      "label": "Strength A",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Heavier goblet squat: 2 × 6–8.",
+        "Heavier dumbbell Romanian deadlift: 2 × 6–8.",
+        "Banded clamshell: 1 × 12–15 per side; slightly firmer band if ready.",
+        "Dumbbell two-leg straight-knee calf raise: 2 × 8–12 on flat ground; slightly heavier if ready.",
+        "Single-leg balance with small forward and diagonal toe taps: 1 × 5 each direction per side; support within reach."
+      ]
+    },
+    "b-5": {
+      "title": "Strength B — Level 5",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Heavier supported dumbbell split squat: 3 × 6–8 per side; rear foot on floor.",
+        "Heavier dumbbell glute bridge: 3 × 8–10.",
+        "Banded side-lying leg raise: 2 × 12–15 per side; slightly firmer band if ready.",
+        "Heavier dumbbell seated bent-knee calf raise: 3 × 10–12.",
+        "Side plank from feet: 2 × 30–40 seconds per side; knees version if needed."
+      ]
+    },
+    "b-5-light": {
+      "title": "Strength B — Level 5 — lighter week",
+      "label": "Strength B",
+      "items": [
+        "Warm up: 5 minutes comfortable walking or cycling.",
+        "Heavier supported dumbbell split squat: 2 × 6–8 per side; rear foot on floor.",
+        "Heavier dumbbell glute bridge: 2 × 8–10.",
+        "Banded side-lying leg raise: 1 × 12–15 per side; slightly firmer band if ready.",
+        "Heavier dumbbell seated bent-knee calf raise: 2 × 10–12.",
+        "Side plank from feet: 1 × 30–40 seconds per side; knees version if needed."
       ]
     }
   }
