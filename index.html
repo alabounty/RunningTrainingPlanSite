@@ -206,6 +206,7 @@ document.querySelector('header .eyebrow').textContent='Training plan';
 document.querySelector('header p').textContent=planData.subtitle;
 const guidanceIds=['rules','speed','frequency'].filter(id=>Object.hasOwn(planData.workouts,id));
 const guidanceSet=new Set(guidanceIds);
+const isRunningWorkout=id=>id==='warmup'||id.startsWith('run-');
 document.getElementById('guidanceSections').innerHTML=guidanceIds.map(id=>{
   const section=planData.workouts[id];
   return `<details id="guidance-${id}"><summary>${esc(section.label)}</summary><ul>${section.items.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></details>`;
@@ -219,7 +220,7 @@ planData.weeks.forEach(week=>{
     const rowTitle=type==='running'?'Running':'Strength / mobility';
     html+=`<h3 class="workout-row-title" id="week-${week.week}-${type}">${rowTitle}</h3><div class="days-grid" role="group" aria-labelledby="week-${week.week}-${type}">`;
     week.days.forEach(d=>{
-      const assigned=d.workouts.filter(id=>!guidanceSet.has(id)&&(type==='running'?id.startsWith('run-'):!id.startsWith('run-'))).map(id=>planData.workouts[id]);
+      const assigned=d.workouts.filter(id=>!guidanceSet.has(id)&&(type==='running'?isRunningWorkout(id):!isRunningWorkout(id))).map(id=>planData.workouts[id]);
       const guidanceLinks=type==='running'?d.workouts.filter(id=>guidanceSet.has(id)).map(id=>`<a href="#guidance-${id}" data-guidance="${id}">${esc(planData.workouts[id].label)}</a>`):[];
       const guidance=guidanceLinks.length?`<span class="guidance-links">${guidanceLinks.join('<br>')}</span>`:'';
       if(type==='support'&&!assigned.length){
